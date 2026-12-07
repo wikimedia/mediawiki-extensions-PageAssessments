@@ -40,7 +40,9 @@
 		fetch: function ( userInput, response, maxRows ) {
 			const allProjects = mw.config.get( 'wgPageAssessmentProjects' ) || [];
 
-			const matchingProjects = allProjects.filter( ( value ) => value.slice( 0, Math.max( 0, userInput.length ) ).toLocaleLowerCase() === userInput.toLocaleLowerCase() );
+			const matchingProjects = allProjects.filter(
+				( value ) => value.toLocaleLowerCase().startsWith( userInput.toLocaleLowerCase() )
+			);
 
 			response( matchingProjects.slice( 0, maxRows ) );
 		}
