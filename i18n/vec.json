@@ -1,0 +1,18 @@
+{
+	"@metadata": {
+		"authors": [
+			"Vajotwo"
+		]
+	},
+	"pageassessments-desc": "Sta estension ła serve par conservar łe vałutasion de pàjina inte na tabeła del database co l’ajuto de na funsion del parser",
+	"pageassessments-special": "Vałutasion de pàjina",
+	"pageassessments-project": "Projeto",
+	"pageassessments-page-namespace": "Namespace de ła pàjina",
+	"pageassessments-page-title": "Tìtoło de ła pàjina",
+	"pageassessments-search": "Serca",
+	"pageassessments-importance": "Inportansa",
+	"pageassessments-class": "Clase",
+	"pageassessments-timestamp": "Marca tenporałe",
+	"pageassessments-total-results": "Rizultati totałi: $1",
+	"pageassessments-error-namespace-filter": "Inserisi un nome de projeto o un tìtoło de pàjina."
+}
