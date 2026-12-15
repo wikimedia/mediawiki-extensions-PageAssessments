@@ -6,7 +6,7 @@
 			"Ladsgroup"
 		]
 	},
-	"apihelp-query+projectpages-param-limit": "حداکثر صفحاتی که برگردانده می‌شود.",
+	"apihelp-query+projectpages-param-limit": "حداکثر صفحه‌هایی که برگردانده می‌شود.",
 	"apihelp-query+projects-summary": "فهرست همهٔ پروژه‌ها",
 	"apihelp-query+projects-param-subprojects": "همچنین شامل زیرپروژه‌ها هم شود.",
 	"apihelp-query+projects-example": "گرفتن فهرست همه پروژه‌ها.",
