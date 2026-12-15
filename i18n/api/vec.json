@@ -1,0 +1,26 @@
+{
+	"@metadata": {
+		"authors": [
+			"Vajotwo"
+		]
+	},
+	"apihelp-query+pageassessments-summary": "Torna i projeti e łe vałutasion asoçià par łe pàjine indicà.",
+	"apihelp-query+pageassessments-param-limit": "Łìmite del nùmaro totałe de projeti da tornar (totałe par tute łe pàjine).",
+	"apihelp-query+pageassessments-param-subprojects": "Torna anca łe vałutasion dei sotoprojeti.",
+	"apihelp-query+pageassessments-example-formatversion": "Otien i dati de projeto e de vałutasion par łe pàjine <kbd>Apple</kbd> e <kbd>Pear</kbd>, doparando el formato de rizultato API pì novo.",
+	"apihelp-query+pageassessments-example-simple": "Otien i dati de projeto e de vałutasion par ła pàjina <kbd>Apple</kbd>.",
+	"apihelp-query+pageassessments-example-subprojects": "Otien i dati de projeto e de vałutasion (anca pai sotoprojeti) par ła pàjina <kbd>Apple</kbd>.",
+	"apihelp-query+projectpages-summary": "Ełenca tute łe pàjine asoçià a uno o pì projeti.",
+	"apihelp-query+projectpages-param-assessments": "Torna anca łe vałutasion par łe pàjine tornà.",
+	"apihelp-query+projectpages-param-projects": "I projeti pai cuałi ełencar pàjine. Se no se indica sto paràmetro, vien incluzi tuti i projeti.",
+	"apihelp-query+projectpages-param-limit": "El nùmaro màsimo de pàjine da tornar.",
+	"apihelp-query+projectpages-example-simple-1": "Otien łe prime 10 pàjine asoçià al Wikiprojeto <kbd>Medicine</kbd> o al Wikiprojeto <kbd>Anatomy</kbd>.",
+	"apihelp-query+projectpages-example-simple-2": "Otien łe prime 10 pàjine asoçià al Wikiprojeto <kbd>Medicine</kbd>, conpresi i dati de vałutasion.",
+	"apihelp-query+projectpages-example-generator": "Otien łe informasion su łe prime 10 pàjine asoçià al Wikiprojeto <kbd>Textile Arts</kbd>.",
+	"apihelp-query+projects-summary": "Ełenca tuti i projeti.",
+	"apihelp-query+projects-param-subprojects": "Includi anca i sotoprojeti.",
+	"apihelp-query+projects-example": "Otien un elenco de tuti i projeti.",
+	"apihelp-query+projects-example-subprojects": "Otien un elenco de tuti i projeti e sotoprojeti.",
+	"apiwarn-pageassessments-nogeneratorassessments": "No xe posìbiłe recuperar i rizultati de vałutasion de pàjina da <kbd>generator=projectpages</kbd>.",
+	"apiwarn-pageassessments-badproject": "Nome de projeto mìa riconosesto: $1."
+}
