@@ -1,0 +1,26 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"apihelp-query+pageassessments-summary": "ݙتے گئے صفحیاں کیتے جڑے منصوبے تے جائزے واپس کرو۔",
+	"apihelp-query+pageassessments-param-limit": "واپس کیتے گئے منصوبیاں دی کُل تعداد دی حد (سارے صفحیاں کیتے کُل)۔",
+	"apihelp-query+pageassessments-param-subprojects": "ذیلی منصوبیاں ولوں جائزے وی واپس کرو۔",
+	"apihelp-query+pageassessments-example-formatversion": "صفحےآں <kbd>Apple</kbd> تے <kbd>Pear</kbd> کیتے منصوبہ تے جائزہ ڈیٹا گھنو، نویں API ورت کے",
+	"apihelp-query+pageassessments-example-simple": "صفحہ <kbd>Apple</kbd> کیتے منصوبہ تے جائزہ ڈیٹا گھنو۔",
+	"apihelp-query+pageassessments-example-subprojects": "صفحہ <kbd>Apple</kbd> کیتے منصوبہ تے جائزہ ڈیٹا گھنو (ذیلی منصوبیاں کیتے وی)۔",
+	"apihelp-query+projectpages-summary": "ہک یا ہک توں ودھ منصوبیاں نال جڑے سارے صفحے ڳݨو۔",
+	"apihelp-query+projectpages-param-assessments": "واپس کیتے گئے صفحیاں کیتے جائزے وی واپس کرو۔",
+	"apihelp-query+projectpages-param-projects": "او منصوبے جنہاں کیتے صفحے ڳݨݨے ہن۔ جے ایہ پیرامیٹر چھوڑ ݙتا ونڄے تاں سارے منصوبے شامل تھیسن۔",
+	"apihelp-query+projectpages-param-limit": "واپس کرݨ آلے صفحیاں دی ودھ توں ودھ تعداد۔",
+	"apihelp-query+projectpages-example-simple-1": "WikiProject <kbd>Medicine</kbd> یا WikiProject <kbd>Anatomy</kbd> نال جڑے پہلے 10 صفحے گھنو",
+	"apihelp-query+projectpages-example-simple-2": "WikiProject <kbd>Medicine</kbd> نال جڑے پہلے 10 صفحے گھنو، جائزہ ڈیٹا سمیت۔",
+	"apihelp-query+projectpages-example-generator": "WikiProject <kbd>Textile Arts</kbd> نال جڑے پہلے 10 صفحیاں کیتے صفحہ معلومات گھنو۔",
+	"apihelp-query+projects-summary": "سارے منصوبے ڳݨو۔",
+	"apihelp-query+projects-param-subprojects": "ذیلی منصوبے وی شامل کرو۔",
+	"apihelp-query+projects-example": "سارے منصوبیاں دی فہرست گھنو۔",
+	"apihelp-query+projects-example-subprojects": "سارے منصوبیاں تے ذیلی منصوبیاں دی فہرست گھنو۔",
+	"apiwarn-pageassessments-nogeneratorassessments": "<kbd>generator=projectpages</kbd> توں صفحہ جائزہ نتائج گھنݨ ممکن کائنی۔",
+	"apiwarn-pageassessments-badproject": "منصوبہ ناں پچھاتا کائنی گیا: $1۔"
+}
