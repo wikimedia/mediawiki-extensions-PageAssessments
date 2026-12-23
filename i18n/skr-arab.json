@@ -1,0 +1,18 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"pageassessments-desc": "ایہ توسیع پارسر فنکشن دی مدد نال ڈیٹا بیس ٹیبل وچ صفحے دیاں تشخیصاں ذخیرہ کرݨ کیتے ہے",
+	"pageassessments-special": "صفحے دیاں تشخیصاں",
+	"pageassessments-project": "منصوبہ",
+	"pageassessments-page-namespace": "صفحے دی ناں دی جاہ",
+	"pageassessments-page-title": "صفحے دا عنوان",
+	"pageassessments-search": "تلاش کرو",
+	"pageassessments-importance": "اہمیت",
+	"pageassessments-class": "درجہ",
+	"pageassessments-timestamp": "وقت دی مہر",
+	"pageassessments-total-results": "کل نتیجے: $1",
+	"pageassessments-error-namespace-filter": "مہربانی کر تے منصوبے دا ناں یا صفحے دا عنوان لکھو۔"
+}
