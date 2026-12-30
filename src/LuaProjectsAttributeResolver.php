@@ -4,7 +4,7 @@ namespace MediaWiki\Extension\PageAssessments;
 
 use MediaWiki\Config\Config;
 use MediaWiki\Extension\Scribunto\Engines\LuaCommon\TitleAttributeResolver;
-use MediaWiki\Linker\LinkTarget;
+use MediaWiki\Title\LinkTarget;
 use MediaWiki\Title\Title;
 
 class LuaProjectsAttributeResolver extends TitleAttributeResolver {
